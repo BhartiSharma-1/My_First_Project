@@ -1,0 +1,57 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+.logo{
+    width: 155px;
+}
+nav{
+    display: flex;
+}
+.navlist{
+    align-items:center;
+    display: flex;
+    margin-top: -32px;
+    padding-inline: 20px;
+}
+.nav-items{
+    display: flex;
+    list-style-type: none;
+}
+.navimages{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-left: 148px;
+}
+.nav-items li{
+    padding: 7px;
+
+}
+.nav-icon{
+    height: 40px;
+    padding: 20px;
+}
+.flagIcon{
+    height: 40px;
+    padding-right:12px;
+}
+.flagarrow{
+    display: flex;
+    align-items: center;
+   padding-right: 20px;
+   
+}
+.loginbutton{
+    margin-right: 20px;
+    color: rgb(6, 99, 186);
+    font-weight: bold;
+    border: 1px solid rgb(6, 99, 186);
+
+    
+}
+.nav-arrow{
+    height: 12px;
+
+}
